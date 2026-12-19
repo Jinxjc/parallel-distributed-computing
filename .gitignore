@@ -1,0 +1,26 @@
+# build outputs
+*.exe
+*.o
+*.obj
+parallel_mergesort
+mpi_cuda_mm
+
+# editor / OS
+~$*
+.DS_Store
+Thumbs.db
+
+# local env / secrets
+.env
+.env.*
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Spark / temp
+spark-tmp/
+data/.raw_bench.tmp
+data/.spark_run.log

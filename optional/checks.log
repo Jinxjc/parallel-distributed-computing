@@ -1,0 +1,14 @@
+# correctness check: MPI+CUDA vs CPU serial reference (self-written ikj)
+# tolerance: max_abs_err < 1e-6  => ok=yes
+check N=256 procs=1 ok=yes max_abs_err=5.684342e-14
+check N=256 procs=2 ok=yes max_abs_err=5.684342e-14
+check N=256 procs=4 ok=yes max_abs_err=5.684342e-14
+check N=512 procs=1 ok=yes max_abs_err=8.526513e-14
+check N=512 procs=2 ok=yes max_abs_err=8.526513e-14
+check N=512 procs=4 ok=yes max_abs_err=8.526513e-14
+check N=1024 procs=1 ok=yes max_abs_err=1.705303e-13
+check N=1024 procs=2 ok=yes max_abs_err=1.705303e-13
+check N=1024 procs=4 ok=yes max_abs_err=1.705303e-13
+check N=2048 procs=1 ok=yes max_abs_err=3.410605e-13
+check N=2048 procs=2 ok=yes max_abs_err=3.410605e-13
+check N=2048 procs=4 ok=yes max_abs_err=3.410605e-13
